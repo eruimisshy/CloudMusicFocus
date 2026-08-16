@@ -1,6 +1,6 @@
 # 网易云音频焦点（CloudMusicFocus）
 
-> 看视频时自动暂停网易云音乐 · Auto-pause NetEase Cloud Music when other apps play audio
+> 看视频时自动暂停网易云音乐，声音停了自动恢复
 
 macOS 菜单栏小工具：当**除网易云音乐以外**的应用开始出声（比如浏览器里看抖音、B 站、YouTube，或微信语音），自动**暂停网易云**；那个声音停下来后再**自动恢复**播放。只有由本工具暂停的播放才会被自动恢复，你手动停的不会被乱动。
 
@@ -10,9 +10,7 @@ macOS 菜单栏小工具：当**除网易云音乐以外**的应用开始出声�
 - 其他声音**安静满约 3 秒** → 恢复网易云（够久，能跨过视频里说话的自然停顿，不会一闪一闪）
 - CPU 占用约 **0.1%**，能耗几乎为零
 
-**English**: A macOS menu-bar utility that automatically pauses **NetEase Cloud Music (网易云音乐)** whenever another app starts playing sound — e.g. watching short videos (Douyin / TikTok / Bilibili / YouTube) in a browser — and resumes it once that sound stops. Short transients like notification dings and the screenshot shutter are ignored. Only playback it paused itself is auto-resumed.
-
-**关键词 / keywords**: 网易云音乐 自动暂停 · 看视频暂停音乐 · netease cloud music auto pause · pause music when playing video · macOS menu bar · audio ducking · 音频焦点
+**关键词**：网易云音乐 自动暂停 · 看视频暂停音乐 · 刷抖音暂停音乐 · 微信语音暂停音乐 · macOS 菜单栏工具 · 音频焦点 · 自动静音与恢复
 
 ## 系统要求
 
